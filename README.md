@@ -1,2 +1,2 @@
-# Endurance-Dex
-All Endurance Dex Info!
+# WEC-Dex
+All WEC Dex Info!
